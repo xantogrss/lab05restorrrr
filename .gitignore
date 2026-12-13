@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+output/*.json
+output/*.tmp
+logs/*.log
+data/bench_*.csv
